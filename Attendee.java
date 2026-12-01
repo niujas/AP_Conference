@@ -16,3 +16,14 @@ public class Attendee {
   coID = attendCoId;
   seatID = attendSeatId;
  }
+public String toString()
+    {
+        return name+" (coId "+coId+"): "+seatId;
+    }
+
+    public static void main(String[] args)
+    {
+        Attendee aa = new Attendee("AA", 1, 1);
+        System.out.println(aa);
+    }
+}
