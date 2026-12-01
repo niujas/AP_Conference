@@ -8,13 +8,13 @@
 // @Author niujas
 
 public class Attendee {
- string name;
+ String name;
  int coId;
  int seatId;
- public Attendee(String name, int coID, int seat ID) {
+ public Attendee(String attendName, int attendCoId, int attendSeatId) {
   name = attendName;
-  coID = attendCoId;
-  seatID = attendSeatId;
+  coId = attendCoId;
+  seatId = attendSeatId;
  }
 public String toString() {
         return name+" (coId "+coId+"): "+seatId;
