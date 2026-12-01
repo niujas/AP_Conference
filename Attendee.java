@@ -8,7 +8,11 @@
 // @Author niujas
 
 public class Attendee {
- string Name;
- int coID;
- int seatID;
- public Attendee(String Name, int coID, int seat ID) {
+ string name;
+ int coId;
+ int seatId;
+ public Attendee(String name, int coID, int seat ID) {
+  name = attendName;
+  coID = attendCoId;
+  seatID = attendSeatId;
+ }
